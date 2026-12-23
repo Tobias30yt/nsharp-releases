@@ -12,8 +12,8 @@ PATH, and lets you optionally install the N# VS Code extension.
 The portable ZIP can also be installed manually. Download it with the matching
 `.sha256` file and verify the checksum before extracting it.
 
-The workflow in this repository checks the public SDK source hourly for a new
-tag matching its `VERSION` and can also be started manually with an exact tag.
-It publishes releases here using this repository's built-in GitHub Actions
-token. No extra token is needed. Releases contain the MSI, portable ZIP, and
-checksum.
+Create or publish a release here with the portable SDK ZIP and checksum. The
+GitHub Actions workflow builds the MSI from the public installer source and
+attaches it to that release. It can also be started manually. Publishing uses
+this repository's built-in GitHub Actions token; no extra token is needed.
+Releases contain the MSI, portable ZIP, and checksum.
