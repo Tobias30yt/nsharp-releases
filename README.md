@@ -1,5 +1,10 @@
 # N# Development Kit releases
 
+N# is proprietary software. Installing the MSI or using the portable kit is
+subject to the included license. Source code is available for inspection only;
+modification and redistribution are not licensed, except where applicable law
+does not allow that restriction.
+
 This public repository hosts the Windows installer and portable N# Development
 Kit release assets. Source code and release automation live in
 [`Tobias30yt/nsharp`](https://github.com/Tobias30yt/nsharp).
