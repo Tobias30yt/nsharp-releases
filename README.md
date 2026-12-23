@@ -12,6 +12,8 @@ PATH, and lets you optionally install the N# VS Code extension.
 The portable ZIP can also be installed manually. Download it with the matching
 `.sha256` file and verify the checksum before extracting it.
 
-The GitHub Actions workflow in the `nsharp` source repository publishes release
-assets here when a `v<version>` tag matching the `VERSION` file is pushed.
-Releases contain the MSI, portable ZIP, and checksum.
+The workflow in this repository checks the public SDK source hourly for a new
+tag matching its `VERSION` and can also be started manually with an exact tag.
+It publishes releases here using this repository's built-in GitHub Actions
+token. No extra token is needed. Releases contain the MSI, portable ZIP, and
+checksum.
